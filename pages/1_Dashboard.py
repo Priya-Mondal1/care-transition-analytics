@@ -65,15 +65,7 @@ st.markdown("<br>", unsafe_allow_html=True)
 # HEADER
 # =====================================================
 
-st.title(" Care Transition Efficiency & Placement Outcome Analytics")
 
-st.markdown("""
-Welcome to the **Care Transition Efficiency & Placement Outcome Analytics Dashboard**.
-
-This dashboard provides a comprehensive overview of care transition performance,
-operational efficiency, and placement outcomes through interactive visualizations
-and key performance indicators.
-""")
 
 st.divider()
 
