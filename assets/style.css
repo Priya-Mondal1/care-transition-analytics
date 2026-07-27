@@ -1,0 +1,70 @@
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+section[data-testid="stSidebar"]{
+    background:#0B1F3A !important;
+    border-right:2px solid #1E3A5F;
+}
+
+/* Sidebar Text */
+
+section[data-testid="stSidebar"] *{
+    color:#FFFFFF !important;
+}
+
+/* Navigation Container */
+
+[data-testid="stSidebarNav"]{
+    padding-top:15px;
+}
+
+/* Navigation Links */
+
+[data-testid="stSidebarNav"] a{
+    color:#E5E7EB !important;
+    font-size:16px !important;
+    font-weight:600 !important;
+    padding:10px 14px !important;
+    border-radius:10px;
+    margin:4px 8px;
+    transition:all .25s ease;
+}
+
+/* Hover */
+
+[data-testid="stSidebarNav"] a:hover{
+    background:#163E73 !important;
+    color:#FFFFFF !important;
+}
+
+/* Selected Page */
+
+[data-testid="stSidebarNav"] a[aria-current="page"]{
+    background:#2563EB !important;
+    color:#FFFFFF !important;
+    font-weight:700 !important;
+}
+
+/* Force Navigation Text */
+
+[data-testid="stSidebarNav"] span{
+    color:inherit !important;
+    font-weight:inherit !important;
+}
+
+/* Sidebar Headings */
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] label{
+    color:#FFFFFF !important;
+    font-weight:700;
+}
+
+/* Divider */
+
+section[data-testid="stSidebar"] hr{
+    border-top:1px solid rgba(255,255,255,.15);
+}
